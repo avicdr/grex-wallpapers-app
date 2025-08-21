@@ -1,0 +1,41 @@
+{
+  "name": "grex-wallpapers",
+  "version": "1.0.0",
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@ajaybhatia/react-native-wallpaper-manager": "^0.0.3",
+    "@react-navigation/drawer": "^6.6.2",
+    "@react-navigation/native": "^6.1.6",
+    "@react-navigation/native-stack": "^6.9.12",
+    "@use-gesture/react": "^10.2.26",
+    "axios": "^1.4.0",
+    "expo": "~48.0.15",
+    "expo-file-system": "~15.2.2",
+    "expo-font": "^11.1.1",
+    "expo-status-bar": "~1.4.4",
+    "lodash": "^4.17.21",
+    "nativewind": "^2.0.11",
+    "react": "18.2.0",
+    "react-native": "0.71.8",
+    "react-native-drawer": "^2.5.1",
+    "react-native-heroicons": "^3.2.0",
+    "react-native-jw-media-player": "^0.2.35",
+    "react-native-progress": "^5.0.0",
+    "react-native-reanimated": "~2.14.4",
+    "react-native-set-wallpaper": "^1.0.4",
+    "react-native-svg": "13.4.0",
+    "react-native-video": "^5.2.1",
+    "tailwindcss": "^3.3.2",
+    "whatwg-url": "^12.0.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0"
+  },
+  "private": true
+}
